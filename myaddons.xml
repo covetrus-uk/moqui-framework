@@ -1,5 +1,5 @@
 <addons default-repository="github-ssh"
-        default="cwf-core,covetrus-core,MarbleERP,SimpleScreens,mantle-usl,mantle-udm,moqui-fop,moqui-sftp,moqui-ai-skill">
+        default="cwf-core,MarbleERP,SimpleScreens,mantle-usl,mantle-udm,moqui-fop,moqui-sftp,moqui-ai-skill">
     <!--
     Covetrus UK components, from https://github.com/covetrus-uk
     Entries here take precedence over same-named entries in addons.xml.
@@ -15,8 +15,6 @@
 
     <!-- Covetrus custom components (private repos, so SSH) -->
     <component name="cwf-core" group="covetrus-uk" version="0.1.0" branch="develop"/>
-    <!-- master has only the initial commit; this is the latest branch whose component.xml is named covetrus-core -->
-    <component name="covetrus-core" group="covetrus-uk" version="1.0.0" branch="COV-finance-modules-and-wholesale-integration"/>
 
     <!-- Moqui / Mantle components forked into covetrus-uk -->
     <component name="MarbleERP" group="covetrus-uk" version="1.0.1" branch="master"/>
@@ -27,5 +25,5 @@
     <component name="moqui-sftp" group="covetrus-uk" version="1.0.3" branch="master"/>
     <component name="moqui-ai-skill" group="covetrus-uk" version="1.0.0" branch="master"/>
 
-    <component-set name="covetrus" components="cwf-core,covetrus-core,MarbleERP,moqui-sftp,moqui-ai-skill"/>
+    <component-set name="covetrus" components="cwf-core,MarbleERP,moqui-sftp,moqui-ai-skill"/>
 </addons>
