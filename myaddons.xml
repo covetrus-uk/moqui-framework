@@ -1,0 +1,31 @@
+<addons default-repository="github-ssh"
+        default="cwf-core,covetrus-core,MarbleERP,SimpleScreens,mantle-usl,mantle-udm,moqui-fop,moqui-sftp,moqui-ai-skill">
+    <!--
+    Covetrus UK components, from https://github.com/covetrus-uk
+    Entries here take precedence over same-named entries in addons.xml.
+
+    After cloning moqui-framework, get runtime + everything in @default:   ./gradlew getRuntime
+    Get one component:                   ./gradlew getComponent -Pcomponent=cwf-core
+    Get a component set:                 ./gradlew getComponentSet -PcomponentSet=covetrus
+    Pull latest for runtime + all components:   ./gradlew gitPullAll
+    -->
+
+    <!-- Runtime directory (public repo, so plain HTTPS) -->
+    <runtime name="moqui-runtime" group="covetrus-uk" branch="master" repository="github"/>
+
+    <!-- Covetrus custom components (private repos, so SSH) -->
+    <component name="cwf-core" group="covetrus-uk" version="0.1.0" branch="develop"/>
+    <!-- master has only the initial commit; this is the latest branch whose component.xml is named covetrus-core -->
+    <component name="covetrus-core" group="covetrus-uk" version="1.0.0" branch="COV-finance-modules-and-wholesale-integration"/>
+
+    <!-- Moqui / Mantle components forked into covetrus-uk -->
+    <component name="MarbleERP" group="covetrus-uk" version="1.0.1" branch="master"/>
+    <component name="SimpleScreens" group="covetrus-uk" version="2.2.2" branch="master"/>
+    <component name="mantle-usl" group="covetrus-uk" version="3.0.0" branch="master"/>
+    <component name="mantle-udm" group="covetrus-uk" branch="master"/>
+    <component name="moqui-fop" group="covetrus-uk" version="2.0.0" branch="master"/>
+    <component name="moqui-sftp" group="covetrus-uk" version="1.0.3" branch="master"/>
+    <component name="moqui-ai-skill" group="covetrus-uk" version="1.0.0" branch="master"/>
+
+    <component-set name="covetrus" components="cwf-core,covetrus-core,MarbleERP,moqui-sftp,moqui-ai-skill"/>
+</addons>
