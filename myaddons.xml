@@ -1,5 +1,5 @@
 <addons default-repository="github-ssh"
-        default="cwf-core,MarbleERP,SimpleScreens,mantle-usl,mantle-udm,moqui-fop,moqui-sftp,moqui-ai-skill">
+        default="cwf-core,MarbleERP,SimpleScreens,mantle-usl,mantle-udm,moqui-fop,moqui-sftp,moqui-ai-skill,moqui-sso">
     <!--
     Covetrus UK components, from https://github.com/covetrus-uk
     Entries here take precedence over same-named entries in addons.xml.
@@ -24,6 +24,9 @@
     <component name="moqui-fop" group="covetrus-uk" version="2.0.0" branch="master"/>
     <component name="moqui-sftp" group="covetrus-uk" version="1.0.3" branch="master"/>
     <component name="moqui-ai-skill" group="covetrus-uk" version="1.0.0" branch="master"/>
+
+    <!-- Okta sign-in (CWF-55), needed to build cwf-core. Public Moqui component, so plain HTTPS; tested with commit 974c787 -->
+    <component name="moqui-sso" group="moqui" version="2.0.0" branch="master" repository="github"/>
 
     <component-set name="covetrus" components="cwf-core,MarbleERP,moqui-sftp,moqui-ai-skill"/>
 </addons>
